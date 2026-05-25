@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocGenAI - Legal Docs in Minutes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+   
+</head>
+
+<body class="min-h-screen overflow-x-hidden bg-gray-800 text-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div
+                        class="w-8 h-8 sm:w-10 sm:h-10 bg-gradient-to-br from-orange-500 to-orange-600 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-sm sm:text-base">D</span>
+                    </div>
+                    <span class="font-display text-lg sm:text-xl hidden sm:block">DocGenAI</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="nav-link">How It Works</a>
+                    <a href="#" class="nav-link">Documents</a>
+                    <a href="#" class="nav-link">Pricing</a>
+                </div>
+
+                <!-- Auth Buttons -->
+                <div class="flex items-center space-x-2 sm:space-x-4">
+                    <button class="nav-link hidden sm:block hover:text-white transition">Sign In</button>
+                    <button class="btn-primary px-4 sm:px-6 py-2 rounded-lg text-sm sm:text-base">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="relative pt-32 sm:pt-40 pb-20 sm:pb-0 overflow-hidden">
+        <!-- Background effects -->
+        <div class="absolute top-20 -left-40 w-80 h-80 glow-effect opacity-20"></div>
+        <div class="absolute bottom-10 -right-40 w-96 h-96 glow-effect opacity-10"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-center">
+                <!-- Left Content -->
+                <div class="hero-content space-y-6 sm:space-y-8 order-2 lg:order-1">
+                    <!-- Badge -->
+                    <div class="inline-block">
+                        <div class="badge-trusted">
+                            ✓ Trusted by 10,000+ companies
+                        </div>
+                    </div>
+
+                    <!-- Heading -->
+                    <div>
+                        <h1
+                            class="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight sm:leading-tight lg:leading-tight mb-4">
+                            Legal Docs
+                            <br>
+                            <span class="text-gradient">in Minutes</span>
+                        </h1>
+                    </div>
+
+                    <!-- Description -->
+                    <p class="text-base sm:text-lg text-gray-300 max-w-md leading-relaxed">
+                        Generate compliant NDAs, contracts, and policies with AI. Fast, affordable, and simple—no lawyer
+                        required.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <button class="btn-primary px-8 py-3 rounded-lg font-semibold transition text-center">
+                            Start Free
+                        </button>
+                        <button class="btn-secondary px-8 py-3 rounded-lg font-semibold transition text-center">
+                            View Sample
+                        </button>
+                    </div>
+
+                    <!-- Trust indicators -->
+                    <div class="pt-4 space-y-2 text-sm text-gray-400">
+                        <p>✓ No credit card required</p>
+                        <p>✓ Get your first document in under 5 minutes</p>
+                    </div>
+                </div>
+
+                <!-- Right Content - Robot Illustration -->
+                <div
+                    class="robot-image relative h-96 sm:h-[500px] lg:h-[600px] order-1 lg:order-2 flex items-center justify-center">
+                    <!-- Glow Background -->
+                    <div class="absolute inset-0 rounded-3xl container-gradient"></div>
+
+                    <!-- Robot SVG -->
+                    <svg viewBox="0 0 300 400" class="w-full h-full max-w-md relative z-10 drop-shadow-2xl">
+                        <!-- Robot Body -->
+                        <defs>
+                            <linearGradient id="robotGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#f0f4f8;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#e0e8f0;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="eyeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" style="stop-color:#20c997;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#0fa588;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+
+                        <!-- Main body -->
+                        <rect x="75" y="100" width="150" height="180" rx="20" fill="url(#robotGradient)"
+                            stroke="#d0d8e0" stroke-width="2" />
+
+                        <!-- Head -->
+                        <rect x="60" y="20" width="180" height="100" rx="30" fill="url(#robotGradient)" stroke="#d0d8e0"
+                            stroke-width="2" />
+
+                        <!-- Top antenna -->
+                        <rect x="140" y="0" width="20" height="30" rx="10" fill="#20c997" />
+                        <circle cx="150" cy="0" r="8" fill="#14b8a6" />
+
+                        <!-- Left ear -->
+                        <ellipse cx="55" cy="50" rx="18" ry="35" fill="url(#robotGradient)" stroke="#d0d8e0"
+                            stroke-width="2" />
+
+                        <!-- Right ear -->
+                        <ellipse cx="245" cy="50" rx="18" ry="35" fill="url(#robotGradient)" stroke="#d0d8e0"
+                            stroke-width="2" />
+
+                        <!-- Left eye -->
+                        <rect x="90" y="45" width="35" height="35" rx="8" fill="url(#eyeGradient)" />
+
+                        <!-- Right eye -->
+                        <rect x="175" y="45" width="35" height="35" rx="8" fill="url(#eyeGradient)" />
+
+                        <!-- Face screen -->
+                        <rect x="75" y="95" width="150" height="80" rx="15" fill="#1a2332" stroke="#d0d8e0"
+                            stroke-width="2" />
+
+                        <!-- Chest circle -->
+                        <circle cx="150" cy="200" r="35" fill="url(#eyeGradient)" stroke="#d0d8e0" stroke-width="2" />
+
+                        <!-- Left arm -->
+                        <g>
+                            <rect x="30" y="130" width="45" height="30" rx="15" fill="url(#robotGradient)"
+                                stroke="#d0d8e0" stroke-width="2" />
+                            <circle cx="35" cy="145" r="8" fill="#20c997" />
+                        </g>
+
+                        <!-- Right arm -->
+                        <g>
+                            <rect x="225" y="130" width="45" height="30" rx="15" fill="url(#robotGradient)"
+                                stroke="#d0d8e0" stroke-width="2" />
+                            <circle cx="265" cy="145" r="8" fill="#20c997" />
+                        </g>
+
+                        <!-- Bottom section -->
+                        <rect x="85" y="290" width="130" height="70" rx="15" fill="url(#robotGradient)" stroke="#d0d8e0"
+                            stroke-width="2" />
+
+                        <!-- Feet -->
+                        <rect x="105" y="370" width="30" height="20" rx="8" fill="#d0d8e0" />
+                        <rect x="165" y="370" width="30" height="20" rx="8" fill="#d0d8e0" />
+                    </svg>
+
+                    <!-- Floating label -->
+                    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-center z-20">
+                        <p class="text-gray-300 font-semibold">AI-Powered Document</p>
+                        <p class="text-gray-300 font-semibold">Generation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Document Templates Section -->
+    <section class="relative py-20 sm:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center space-y-4 sm:space-y-6 mb-16 sm:mb-20 lg:mb-24">
+                <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">
+                    Document Templates
+                </h2>
+                <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto">
+                    Professional, attorney-reviewed templates for every business need
+                </p>
+            </div>
+
+            <!-- Templates Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8">
+                <!-- Template 1: NDA (Mutual) -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-6 sm:p-8 space-y-4 transition-all duration-300 cursor-pointer group-hover:transform group-hover:scale-105 h-full flex flex-col items-center justify-center text-center">
+                        <div class="text-4xl sm:text-5xl">🦊</div>
+                        <h3 class="font-semibold text-sm sm:text-base">NDA (Mutual)</h3>
+                    </div>
+                </div>
+
+                <!-- Template 2: NDA (Non-Mutual) -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-6 sm:p-8 space-y-4 transition-all duration-300 cursor-pointer group-hover:transform group-hover:scale-105 h-full flex flex-col items-center justify-center text-center">
+                        <div class="text-4xl sm:text-5xl">🔒</div>
+                        <h3 class="font-semibold text-sm sm:text-base">NDA (Non-Mutual)</h3>
+                    </div>
+                </div>
+
+                <!-- Template 3: Privacy Policy -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-6 sm:p-8 space-y-4 transition-all duration-300 cursor-pointer group-hover:transform group-hover:scale-105 h-full flex flex-col items-center justify-center text-center">
+                        <div class="text-4xl sm:text-5xl">📋</div>
+                        <h3 class="font-semibold text-sm sm:text-base">Privacy Policy</h3>
+                    </div>
+                </div>
+
+                <!-- Template 4: Terms of Service -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-6 sm:p-8 space-y-4 transition-all duration-300 cursor-pointer group-hover:transform group-hover:scale-105 h-full flex flex-col items-center justify-center text-center">
+                        <div class="text-4xl sm:text-5xl">⚖️</div>
+                        <h3 class="font-semibold text-sm sm:text-base">Terms of Service</h3>
+                    </div>
+                </div>
+
+                <!-- Template 5: Freelance Contract -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-6 sm:p-8 space-y-4 transition-all duration-300 cursor-pointer group-hover:transform group-hover:scale-105 h-full flex flex-col items-center justify-center text-center">
+                        <div class="text-4xl sm:text-5xl">💼</div>
+                        <h3 class="font-semibold text-sm sm:text-base">Freelance Contract</h3>
+                    </div>
+                </div>
+
+                <!-- Template 6: Employment Agreement -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-6 sm:p-8 space-y-4 transition-all duration-300 cursor-pointer group-hover:transform group-hover:scale-105 h-full flex flex-col items-center justify-center text-center">
+                        <div class="text-4xl sm:text-5xl">👥</div>
+                        <h3 class="font-semibold text-sm sm:text-base">Employment Agreement</h3>
+                    </div>
+                </div>
+
+                <!-- Template 7: Consulting Agreement -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-6 sm:p-8 space-y-4 transition-all duration-300 cursor-pointer group-hover:transform group-hover:scale-105 h-full flex flex-col items-center justify-center text-center">
+                        <div class="text-4xl sm:text-5xl">☎️</div>
+                        <h3 class="font-semibold text-sm sm:text-base">Consulting Agreement</h3>
+                    </div>
+                </div>
+
+                <!-- Template 8: Service Agreement -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-6 sm:p-8 space-y-4 transition-all duration-300 cursor-pointer group-hover:transform group-hover:scale-105 h-full flex flex-col items-center justify-center text-center">
+                        <div class="text-4xl sm:text-5xl">📄</div>
+                        <h3 class="font-semibold text-sm sm:text-base">Service Agreement</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative background elements -->
+        <div class="absolute top-1/4 -left-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+        <div class="absolute bottom-0 -right-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section class="relative py-20 sm:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center space-y-4 sm:space-y-6 mb-16 sm:mb-20 lg:mb-24">
+                <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">
+                    Key Features
+                </h2>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
+                <!-- Feature 1: Attorney-reviewed templates -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-4 transition-all duration-300 h-full flex flex-col">
+                        <!-- Icon -->
+                        <div class="text-4xl sm:text-5xl">⚡</div>
+
+                        <!-- Title -->
+                        <h3 class="font-semibold text-lg sm:text-xl">
+                            Attorney-reviewed templates
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                            Created by legal experts for accuracy and compliance
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 2: US-business friendly -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-4 transition-all duration-300 h-full flex flex-col">
+                        <!-- Icon -->
+                        <div class="text-4xl sm:text-5xl">🇺🇸</div>
+
+                        <!-- Title -->
+                        <h3 class="font-semibold text-lg sm:text-xl">
+                            US-business friendly
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                            Compliant with US laws and regulations
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 3: No legal jargon -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-4 transition-all duration-300 h-full flex flex-col">
+                        <!-- Icon -->
+                        <div class="text-4xl sm:text-5xl">📄</div>
+
+                        <!-- Title -->
+                        <h3 class="font-semibold text-lg sm:text-xl">
+                            No legal jargon
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                            Clear, plain English everyone can understand
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 4: Edit & export anytime -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-4 transition-all duration-300 h-full flex flex-col">
+                        <!-- Icon -->
+                        <div class="text-4xl sm:text-5xl">✏️</div>
+
+                        <!-- Title -->
+                        <h3 class="font-semibold text-lg sm:text-xl">
+                            Edit & export anytime
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                            Customize documents to your specific needs
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 5: Secure & private -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-4 transition-all duration-300 h-full flex flex-col">
+                        <!-- Icon -->
+                        <div class="text-4xl sm:text-5xl">🔒</div>
+
+                        <!-- Title -->
+                        <h3 class="font-semibold text-lg sm:text-xl">
+                            Secure & private
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                            Your documents are never shared or stored
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 6: Instant generation -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-4 transition-all duration-300 h-full flex flex-col">
+                        <!-- Icon -->
+                        <div class="text-4xl sm:text-5xl">⚡</div>
+
+                        <!-- Title -->
+                        <h3 class="font-semibold text-lg sm:text-xl">
+                            Instant generation
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                            Get professional documents in under 5 minutes
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative background elements -->
+        <div class="absolute top-1/4 -left-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+        <div class="absolute bottom-0 -right-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+    </section>
+
+    <!-- Problem & Solution Section -->
+    <section class="relative py-20 sm:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-20 items-center">
+                <!-- Left: The Problem -->
+                <div class="space-y-8 sm:space-y-10 order-2 lg:order-1 animation-fadeIn">
+                    <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl leading-tight">
+                        The Problem
+                    </h2>
+
+                    <div class="space-y-6 sm:space-y-8">
+                        <!-- Problem 1 -->
+                        <div class="flex gap-4 sm:gap-6 group">
+                            <div class="flex-shrink-0">
+                                <div
+                                    class="flex items-center justify-center h-12 w-12 sm:h-14 sm:w-14 rounded-lg bg-gradient-to-br from-yellow-400 to-yellow-600 transform group-hover:scale-110 transition-transform">
+                                    <span class="text-xl sm:text-2xl">💰</span>
+                                </div>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-base sm:text-lg">Hiring lawyers is expensive</h3>
+                                <p class="text-sm sm:text-base text-gray-400">Legal services can cost thousands for
+                                    simple documents</p>
+                            </div>
+                        </div>
+
+                        <!-- Problem 2 -->
+                        <div class="flex gap-4 sm:gap-6 group">
+                            <div class="flex-shrink-0">
+                                <div
+                                    class="flex items-center justify-center h-12 w-12 sm:h-14 sm:w-14 rounded-lg bg-gradient-to-br from-gray-300 to-gray-500 transform group-hover:scale-110 transition-transform">
+                                    <span class="text-xl sm:text-2xl">⏰</span>
+                                </div>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-base sm:text-lg">Legal documents take time</h3>
+                                <p class="text-sm sm:text-base text-gray-400">Traditional drafting takes weeks or months
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Problem 3 -->
+                        <div class="flex gap-4 sm:gap-6 group">
+                            <div class="flex-shrink-0">
+                                <div
+                                    class="flex items-center justify-center h-12 w-12 sm:h-14 sm:w-14 rounded-lg bg-gradient-to-br from-slate-400 to-slate-600 transform group-hover:scale-110 transition-transform">
+                                    <span class="text-xl sm:text-2xl">📖</span>
+                                </div>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-base sm:text-lg">Confusing legal language</h3>
+                                <p class="text-sm sm:text-base text-gray-400">Complex jargon makes documents hard to
+                                    understand</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Our Solution -->
+                <div class="order-1 lg:order-2">
+                    <div class="relative">
+                        <!-- Glowing border card -->
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-orange-500/20 to-orange-500/5 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+
+                        <div
+                            class="relative bg-gradient-to-br from-gray-900/50 to-gray-900/20 border-2 border-orange-500/40 rounded-3xl p-8 sm:p-10 lg:p-12 space-y-8 group hover:border-orange-500/60 transition-all duration-300">
+                            <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl leading-tight">
+                                Our Solution
+                            </h2>
+
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                                Our AI creates clear, ready-to-use legal documents tailored to your business in minutes.
+                                No legal jargon. No confusion. Just documents you can understand and use immediately.
+                            </p>
+
+                            <div class="space-y-4 sm:space-y-5">
+                                <!-- Benefit 1 -->
+                                <div class="flex items-start gap-3 sm:gap-4">
+                                    <div class="flex-shrink-0 mt-1">
+                                        <div
+                                            class="flex items-center justify-center h-5 w-5 sm:h-6 sm:w-6 rounded-full bg-red-500">
+                                            <svg class="w-3 h-3 sm:w-4 sm:h-4 text-white" fill="currentColor"
+                                                viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd"
+                                                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                                    clip-rule="evenodd" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <span class="font-semibold text-sm sm:text-base">Save thousands on legal fees</span>
+                                </div>
+
+                                <!-- Benefit 2 -->
+                                <div class="flex items-start gap-3 sm:gap-4">
+                                    <div class="flex-shrink-0 mt-1">
+                                        <div
+                                            class="flex items-center justify-center h-5 w-5 sm:h-6 sm:w-6 rounded-full bg-red-500">
+                                            <svg class="w-3 h-3 sm:w-4 sm:h-4 text-white" fill="currentColor"
+                                                viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd"
+                                                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                                    clip-rule="evenodd" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <span class="font-semibold text-sm sm:text-base">Get documents in minutes, not
+                                        months</span>
+                                </div>
+
+                                <!-- Benefit 3 -->
+                                <div class="flex items-start gap-3 sm:gap-4">
+                                    <div class="flex-shrink-0 mt-1">
+                                        <div
+                                            class="flex items-center justify-center h-5 w-5 sm:h-6 sm:w-6 rounded-full bg-red-500">
+                                            <svg class="w-3 h-3 sm:w-4 sm:h-4 text-white" fill="currentColor"
+                                                viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd"
+                                                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                                    clip-rule="evenodd" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <span class="font-semibold text-sm sm:text-base">Clear, plain English
+                                        language</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative background elements -->
+        <div class="absolute top-1/2 -left-64 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+        <div class="absolute bottom-0 -right-64 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="relative py-20 sm:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center space-y-4 sm:space-y-6 mb-16 sm:mb-20 lg:mb-24">
+                <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">
+                    How It Works
+                </h2>
+                <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto">
+                    Simple, intuitive, and fast. Three steps to your legal documents.
+                </p>
+            </div>
+
+            <!-- Steps Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
+                <!-- Step 1 -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-6 transition-all duration-300 h-full flex flex-col">
+                        <!-- Step Number -->
+                        <div>
+                            <span
+                                class="font-display text-6xl sm:text-7xl bg-gradient-to-r from-orange-500 to-red-600 -webkit-background-clip: text -webkit-text-fill-color: transparent bg-clip-text font-bold">01</span>
+                        </div>
+
+                        <!-- Title -->
+                        <h3 class="font-display text-2xl sm:text-3xl leading-tight">
+                            Choose a Document Type
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed flex-grow">
+                            Select from NDA, Contract, Privacy Policy, and more
+                        </p>
+
+                        <!-- Arrow Icon -->
+                        <div class="pt-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <svg class="w-6 h-6 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="group relative md:translate-y-8 lg:translate-y-0">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-6 transition-all duration-300 h-full flex flex-col">
+                        <!-- Step Number -->
+                        <div>
+                            <span
+                                class="font-display text-6xl sm:text-7xl bg-gradient-to-r from-orange-500 to-red-600 -webkit-background-clip: text -webkit-text-fill-color: transparent bg-clip-text font-bold">02</span>
+                        </div>
+
+                        <!-- Title -->
+                        <h3 class="font-display text-2xl sm:text-3xl leading-tight">
+                            Answer Simple Questions
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed flex-grow">
+                            Our AI asks just what it needs to know about your business
+                        </p>
+
+                        <!-- Arrow Icon -->
+                        <div class="pt-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <svg class="w-6 h-6 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-6 transition-all duration-300 h-full flex flex-col">
+                        <!-- Step Number -->
+                        <div>
+                            <span
+                                class="font-display text-6xl sm:text-7xl bg-gradient-to-r from-orange-500 to-red-600 -webkit-background-clip: text -webkit-text-fill-color: transparent bg-clip-text font-bold">03</span>
+                        </div>
+
+                        <!-- Title -->
+                        <h3 class="font-display text-2xl sm:text-3xl leading-tight">
+                            Download or Edit Instantly
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed flex-grow">
+                            Get your document ready to use or customize further
+                        </p>
+
+                        <!-- Arrow Icon -->
+                        <div class="pt-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <svg class="w-6 h-6 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative background elements -->
+        <div class="absolute top-1/4 -left-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+        <div class="absolute bottom-0 -right-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="relative py-20 sm:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center space-y-4 sm:space-y-6 mb-16 sm:mb-20 lg:mb-24">
+                <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">
+                    Simple, Transparent Pricing
+                </h2>
+                <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto">
+                    Choose the plan that fits your needs
+                </p>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 lg:gap-12 items-stretch">
+                <!-- Starter Plan -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-8 transition-all duration-300 h-full flex flex-col">
+                        <!-- Plan Name -->
+                        <div class="space-y-2">
+                            <h3 class="font-display text-2xl sm:text-3xl">Starter</h3>
+                            <p class="text-gray-400 text-sm sm:text-base">Perfect for getting started</p>
+                        </div>
+
+                        <!-- Price -->
+                        <div class="space-y-1">
+                            <span class="text-4xl sm:text-5xl font-bold">$0</span>
+                        </div>
+
+                        <!-- Button -->
+                        <button
+                            class="w-full bg-gray-800 hover:bg-gray-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-300">
+                            Get started
+                        </button>
+
+                        <!-- Features -->
+                        <div class="space-y-4 flex-grow">
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">1 document per month</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Watermarked documents</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Basic templates</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Email support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pro Plan (Featured) -->
+                <div class="group relative lg:transform lg:scale-105 lg:z-10">
+                    <!-- Recommended Badge -->
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span
+                            class="bg-gradient-to-r from-orange-600 to-orange-500 text-white px-4 py-1 rounded-full text-xs sm:text-sm font-bold uppercase">
+                            Recommended
+                        </span>
+                    </div>
+
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-orange-500/5 rounded-2xl opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/60 to-gray-900/40 border-2 border-orange-500/60 group-hover:border-orange-500 rounded-2xl p-8 sm:p-10 space-y-8 transition-all duration-300 h-full flex flex-col">
+                        <!-- Plan Name -->
+                        <div class="space-y-2">
+                            <h3 class="font-display text-2xl sm:text-3xl">Pro</h3>
+                            <p class="text-gray-400 text-sm sm:text-base">For most small businesses</p>
+                        </div>
+
+                        <!-- Price -->
+                        <div class="space-y-1">
+                            <div className="space-x-1">
+                                <span class="text-4xl sm:text-5xl font-bold">$29</span>
+                                <span class="text-gray-400 text-sm sm:text-base">/month</span>
+                            </div>
+                        </div>
+
+                        <!-- Button -->
+                        <button
+                            class="w-full btn-primary py-3 px-6 rounded-lg font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-orange-500/50">
+                            Start free Trial
+                        </button>
+
+                        <!-- Features -->
+                        <div class="space-y-4 flex-grow">
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Unlimited documents</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">No watermark</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Editable formats</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Priority support</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Advanced templates</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Plan -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-8 transition-all duration-300 h-full flex flex-col">
+                        <!-- Plan Name -->
+                        <div class="space-y-2">
+                            <h3 class="font-display text-2xl sm:text-3xl">Business</h3>
+                            <p class="text-gray-400 text-sm sm:text-base">For growing teams</p>
+                        </div>
+
+                        <!-- Price -->
+                        <div class="space-y-1">
+                            <div className="space-x-1">
+                                <span class="text-4xl sm:text-5xl font-bold">$79</span>
+                                <span class="text-gray-400 text-sm sm:text-base">/month</span>
+                            </div>
+                        </div>
+
+                        <!-- Button -->
+                        <button
+                            class="w-full bg-gray-800 hover:bg-gray-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-300">
+                            Contact Sales
+                        </button>
+
+                        <!-- Features -->
+                        <div class="space-y-4 flex-grow">
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Everything in Pro</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Team access</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Client documents</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Priority support</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold mt-0.5">✓</span>
+                                <span class="text-gray-300 text-sm sm:text-base">Custom templates</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative background elements -->
+        <div class="absolute top-1/4 -left-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+        <div class="absolute bottom-0 -right-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="relative py-20 sm:py-32 overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center space-y-4 sm:space-y-6 mb-16 sm:mb-20 lg:mb-24">
+                <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-gray-400 text-base sm:text-lg">
+                    Everything you need to know
+                </p>
+            </div>
+
+            <!-- FAQ Items -->
+            <div class="space-y-4 sm:space-y-10">
+                <!-- FAQ Item 1 -->
+                <details class="group">
+                    <summary
+                        class="flex items-center justify-between cursor-pointer bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 rounded-xl p-6 sm:p-8 transition-all duration-300 hover:border-orange-500/40">
+                        <span class="font-semibold text-base sm:text-lg">Is this legally binding?</span>
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6 text-red-500 transform transition-transform duration-300 group-open:rotate-180"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </summary>
+                    <div
+                        class="bg-gradient-to-br from-gray-900/30 to-gray-900/10 border border-gray-800/40 border-t-0 rounded-b-xl p-6 sm:p-8 text-gray-400 text-sm sm:text-base">
+                        <p>Our documents are created by legal experts and are designed to be legally binding. However,
+                            for complex legal matters, we recommend having a qualified attorney review your specific
+                            situation to ensure compliance with your jurisdiction's laws.</p>
+                    </div>
+                </details>
+
+                <!-- FAQ Item 2 -->
+                <details class="group">
+                    <summary
+                        class="flex items-center justify-between cursor-pointer bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 rounded-xl p-6 sm:p-8 transition-all duration-300 hover:border-orange-500/40">
+                        <span class="font-semibold text-base sm:text-lg">Can I customize documents?</span>
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6 text-red-500 transform transition-transform duration-300 group-open:rotate-180"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </summary>
+                    <div
+                        class="bg-gradient-to-br from-gray-900/30 to-gray-900/10 border border-gray-800/40 border-t-0 rounded-b-xl p-6 sm:p-8 text-gray-400 text-sm sm:text-base">
+                        <p>Yes! All documents generated can be downloaded and edited in standard formats like Word,
+                            Google Docs, and PDF. You can customize them to match your specific needs and preferences.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ Item 3 -->
+                <details class="group">
+                    <summary
+                        class="flex items-center justify-between cursor-pointer bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 rounded-xl p-6 sm:p-8 transition-all duration-300 hover:border-orange-500/40">
+                        <span class="font-semibold text-base sm:text-lg">Is this US-specific?</span>
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6 text-red-500 transform transition-transform duration-300 group-open:rotate-180"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </summary>
+                    <div
+                        class="bg-gradient-to-br from-gray-900/30 to-gray-900/10 border border-gray-800/40 border-t-0 rounded-b-xl p-6 sm:p-8 text-gray-400 text-sm sm:text-base">
+                        <p>Yes, our templates are designed specifically for US businesses and comply with US laws and
+                            regulations. If you need documents for other jurisdictions, please consult with a local
+                            attorney.</p>
+                    </div>
+                </details>
+
+                <!-- FAQ Item 4 -->
+                <details class="group">
+                    <summary
+                        class="flex items-center justify-between cursor-pointer bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 rounded-xl p-6 sm:p-8 transition-all duration-300 hover:border-orange-500/40">
+                        <span class="font-semibold text-base sm:text-lg">Can I cancel anytime?</span>
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6 text-red-500 transform transition-transform duration-300 group-open:rotate-180"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </summary>
+                    <div
+                        class="bg-gradient-to-br from-gray-900/30 to-gray-900/10 border border-gray-800/40 border-t-0 rounded-b-xl p-6 sm:p-8 text-gray-400 text-sm sm:text-base">
+                        <p>Absolutely! You can cancel your subscription at any time with no penalties or hidden fees. If
+                            you're on a free trial, you won't be charged anything unless you choose to upgrade.</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- Decorative background elements -->
+        <div class="absolute top-1/4 -left-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+        <div class="absolute bottom-0 -right-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="relative py-20 sm:py-32 overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- CTA Background -->
+            <div class="relative">
+                <div class="absolute inset-0 bg-gradient-to-r from-gray-900/40 to-red-900/20 rounded-3xl blur-2xl">
+                </div>
+                <div
+                    class="relative bg-gradient-to-br from-gray-900/60 via-red-900/30 to-gray-900/40 border border-red-900/40 rounded-3xl p-12 sm:p-16 lg:p-20 text-center space-y-8 sm:space-y-10">
+                    <!-- Heading -->
+                    <div class="space-y-4 sm:space-y-6">
+                        <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">
+                            Stop Paying for
+                            <br>
+                            <span class="text-gradient">Basic Lawyers.</span>
+                        </h2>
+                    </div>
+
+                    <!-- Description -->
+                    <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+                        Generate professional, compliant legal documents today. No credit card required.
+                    </p>
+
+                    <!-- CTA Button -->
+                    <button
+                        class="btn-primary px-8 sm:px-12 py-4 rounded-lg font-semibold transition-all duration-300 text-base sm:text-lg inline-block hover:shadow-xl hover:shadow-orange-500/50">
+                        Generate Your First Document
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative background elements -->
+        <div class="absolute top-0 -left-40 w-96 h-96 glow-effect opacity-10 pointer-events-none"></div>
+        <div class="absolute bottom-0 -right-40 w-96 h-96 glow-effect opacity-10 pointer-events-none"></div>
+    </section>
+
+    <!-- Trust & Disclaimer Section -->
+    <section class="relative py-20 sm:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Trust Cards Grid -->
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10 mb-12 sm:mb-16 lg:mb-20">
+                <!-- Card 1: Security -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-4 transition-all duration-300 h-full flex flex-col">
+                        <!-- Icon -->
+                        <div class="text-4xl sm:text-5xl">🔒</div>
+
+                        <!-- Title -->
+                        <h3 class="font-semibold text-lg sm:text-xl">
+                            Security
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                            Enterprise-grade encryption protects your data
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Privacy -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-4 transition-all duration-300 h-full flex flex-col">
+                        <!-- Icon -->
+                        <div class="text-4xl sm:text-5xl">🛡️</div>
+
+                        <!-- Title -->
+                        <h3 class="font-semibold text-lg sm:text-xl">
+                            Privacy
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                            Your documents are never shared or retained
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3: US-Focused -->
+                <div class="group relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl">
+                    </div>
+                    <div
+                        class="relative bg-gradient-to-br from-gray-900/40 to-gray-900/20 border border-gray-800/60 group-hover:border-orange-500/40 rounded-2xl p-8 sm:p-10 space-y-4 transition-all duration-300 h-full flex flex-col">
+                        <!-- Icon -->
+                        <div class="text-4xl sm:text-5xl">🇺🇸</div>
+
+                        <!-- Title -->
+                        <h3 class="font-semibold text-lg sm:text-xl">
+                            US-Focused
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                            Compliant with all US business regulations
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Disclaimer Box -->
+            <div class="relative">
+                <div class="absolute inset-0 bg-gradient-to-r from-gray-600/10 to-gray-600/5 rounded-2xl blur-xl"></div>
+                <div
+                    class="relative bg-gradient-to-br from-gray-800/30 to-gray-900/30 border border-gray-700/40 rounded-2xl p-8 sm:p-12 space-y-4">
+                    <h3 class="font-display text-xl sm:text-2xl">
+                        Important Disclaimer
+                    </h3>
+                    <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                        This tool does not replace a licensed attorney. Documents generated are for informational
+                        purposes. For complex legal matters or specific legal advice, please consult with a qualified
+                        attorney.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative background elements -->
+        <div class="absolute top-1/4 -left-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+        <div class="absolute bottom-0 -right-40 w-96 h-96 glow-effect opacity-5 pointer-events-none"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+        class="relative bg-gradient-to-b from-gray-900/40 to-gray-950/80 border-t border-gray-800/40 mt-20 sm:mt-32 py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Footer Content -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-12 mb-12 sm:mb-16">
+                <!-- Brand Column -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <div
+                            class="w-8 h-8 bg-gradient-to-br from-orange-500 to-orange-600 rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-sm">D</span>
+                        </div>
+                        <span class="font-display text-lg font-bold">DocGenAI</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        AI Legal Document Generator for US businesses
+                    </p>
+                </div>
+
+                <!-- Product Column -->
+                <div class="space-y-4">
+                    <h4 class="font-semibold text-white text-base">Product</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">How It
+                                Works</a></li>
+                        <li><a href="#"
+                                class="text-gray-400 hover:text-white transition-colors duration-300">Documents</a></li>
+                        <li><a href="#"
+                                class="text-gray-400 hover:text-white transition-colors duration-300">Pricing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">FAQ</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Company Column -->
+                <div class="space-y-4">
+                    <h4 class="font-semibold text-white text-base">Company</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">About</a>
+                        </li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Blog</a>
+                        </li>
+                        <li><a href="#"
+                                class="text-gray-400 hover:text-white transition-colors duration-300">Contact</a></li>
+                        <li><a href="#"
+                                class="text-gray-400 hover:text-white transition-colors duration-300">Careers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal Column -->
+                <div class="space-y-4">
+                    <h4 class="font-semibold text-white text-base">Legal</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Privacy
+                                Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Terms of
+                                Service</a></li>
+                        <li><a href="#"
+                                class="text-gray-400 hover:text-white transition-colors duration-300">Disclaimer</a>
+                        </li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Contact
+                                Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-800/40 pt-8 sm:pt-12">
+                <!-- Copyright -->
+                <div class="text-center text-xs sm:text-sm text-gray-500 space-y-2">
+                    <p>
+                        © 2025 DocGenAI. All rights reserved. This tool does not replace a licensed attorney. Developed
+                        by
+                        <a href="#"
+                            class="text-orange-500 hover:text-orange-400 transition-colors duration-300">Codescandy</a>
+                        • Distributed by
+                        <a href="#"
+                            class="text-orange-500 hover:text-orange-400 transition-colors duration-300">ThemeWagon</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+  
+</body>
+
+</html>
